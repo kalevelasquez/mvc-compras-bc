@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|c:\\users\\kalex\\onedrive\\documentos\\dev pruebas\\bac prueba\\mvc-compras-bc\\mvc-compras-bc\\mvc-compras-bc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3AC598FC-29DE-4E14-9EC7-0FB5D45465E2}|MVC-Compras-BC\\MVC-Compras-BC.csproj|solutionrelative:mvc-compras-bc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Data\\ComprasContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVC-Compras-BC\\Data\\ComprasContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T05:02:35.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:36:32.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:35:35.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:28:35.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:16:50.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:12:10.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Program.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Program.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Program.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:52:05.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ComprasContext.cs",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Data\\ComprasContext.cs",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\Data\\ComprasContext.cs",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\Data\\ComprasContext.cs",
+              "RelativeToolTip": "MVC-Compras-BC\\Data\\ComprasContext.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:51:28.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\appsettings.json",
+              "RelativeDocumentMoniker": "MVC-Compras-BC\\appsettings.json",
+              "ToolTip": "C:\\Users\\kalex\\OneDrive\\Documentos\\DEV PRUEBAS\\BAC PRUEBA\\mvc-compras-bc\\MVC-Compras-BC\\MVC-Compras-BC\\appsettings.json",
+              "RelativeToolTip": "MVC-Compras-BC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T03:51:04.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
